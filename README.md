@@ -28,4 +28,4 @@ L'analyse montre que la relation entre les variables n'est pas purement linéair
 - **Scikit-Learn** : Sélection de variables et modèles de Machine Learning.
 - **Matplotlib** : Visualisation de données.
 
-## 🚀 Installation et Utilisation
+
